@@ -2,6 +2,7 @@
   "name": "school-and-college",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://namith-hub.github.io/school_college",
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
