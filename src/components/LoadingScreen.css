@@ -1,0 +1,306 @@
+.loading-screen-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+  overflow: hidden;
+}
+
+.loading-screen-container.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Animation Scene Container */
+.animation-scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Scene Title (Kuvempunagar Educational Institute) */
+.scene-title {
+  position: absolute;
+  top: 20%;
+  color: #FFFFFF;
+  font-family: var(--font-headings);
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  opacity: 0;
+  animation: title-appear 0.5s ease forwards;
+  animation-delay: 1s;
+  text-shadow: 0 2px 10px rgba(255, 255, 255, 0.15);
+}
+
+@keyframes title-appear {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* School Building Construction - Modern School Style */
+.school-container {
+  position: absolute;
+  bottom: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0;
+  transform: scale(0.5);
+  animation: build-school 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes build-school {
+  0% { opacity: 0; transform: scale(0.5) translateY(50px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Modern pitched roof */
+.school-roof {
+  width: 260px;
+  height: 0;
+  border-left: 130px solid transparent;
+  border-right: 130px solid transparent;
+  border-bottom: 50px solid var(--color-accent);
+  margin-bottom: -2px;
+  position: relative;
+  filter: drop-shadow(0 -2px 4px rgba(0,0,0,0.08));
+}
+
+/* Modern school body with windows instead of pillars */
+.school-pillars {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  width: 240px;
+  background: #FFFFFF;
+  padding: 14px 20px;
+  border-top: none;
+  border-left: 3px solid var(--color-bg-alt);
+  border-right: 3px solid var(--color-bg-alt);
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.04);
+}
+
+/* Windows instead of pillars */
+.pillar {
+  width: 32px;
+  height: 36px;
+  background: #B8D4E8;
+  border-radius: 3px;
+  border: 2px solid #E8E0D0;
+  box-shadow: inset 0 0 6px rgba(135, 195, 230, 0.3);
+}
+
+/* School base with entrance */
+.school-base {
+  width: 260px;
+  height: 50px;
+  background: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  border-top: 2px solid var(--color-bg-alt);
+  border-left: 3px solid var(--color-bg-alt);
+  border-right: 3px solid var(--color-bg-alt);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  position: relative;
+}
+
+/* Entrance door */
+.school-door {
+  width: 36px;
+  height: 44px;
+  background: var(--color-accent);
+  border-radius: 18px 18px 0 0;
+  border: 2px solid var(--color-accent-dark);
+}
+
+/* Road */
+.road {
+  position: absolute;
+  bottom: 30%;
+  width: 100%;
+  height: 4px;
+  background: var(--color-border);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+/* Van Arrival and Departure */
+.school-van {
+  position: absolute;
+  bottom: 30%;
+  left: -200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: van-drive 5.5s linear forwards;
+}
+
+@keyframes van-drive {
+  0% { left: -200px; }
+  27% { left: 50%; transform: translateX(-50%); }
+  63% { left: 50%; transform: translateX(-50%); }
+  81% { left: 100vw; transform: translateX(0); }
+  100% { left: 100vw; }
+}
+
+.van-body {
+  width: 120px;
+  height: 60px;
+  background: var(--color-accent);
+  border-radius: 10px 20px 0 0;
+  position: relative;
+  border: 2px solid var(--color-accent-dark);
+}
+
+.van-window {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  width: 40px;
+  height: 25px;
+  background: #B8D4E8;
+  border-radius: 2px 10px 0 0;
+  border: 1px solid var(--color-accent-dark);
+}
+
+.van-stripe {
+  position: absolute;
+  top: 40px;
+  width: 100%;
+  height: 5px;
+  background: var(--color-accent-dark);
+}
+
+.van-wheel {
+  width: 24px;
+  height: 24px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  position: absolute;
+  bottom: -12px;
+  border: 3px solid var(--color-text-muted);
+  animation: wheel-spin 2s linear infinite;
+}
+
+.wheel-left { left: 15px; }
+.wheel-right { right: 15px; }
+
+@keyframes wheel-spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* Children Drop-off */
+.children-group {
+  position: absolute;
+  bottom: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.child {
+  position: absolute;
+  bottom: 0;
+  width: 15px;
+  height: 25px;
+  border-radius: 10px 10px 0 0;
+  opacity: 0;
+}
+
+/* Children pop out at 2.5s and run to door until 3.5s */
+.child-1 { background: var(--color-accent); animation: dropoff 1s ease-in-out forwards; animation-delay: 2.5s; }
+.child-2 { background: var(--color-accent-dark); animation: dropoff 1s ease-in-out forwards; animation-delay: 2.7s; }
+.child-3 { background: var(--color-accent-light); animation: dropoff 1s ease-in-out forwards; animation-delay: 2.9s; }
+
+@keyframes dropoff {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  20% { opacity: 1; transform: translate(-20px, 10px) scale(1); }
+  80% { opacity: 1; transform: translate(0px, -20px) scale(0.8); }
+  100% { opacity: 0; transform: translate(0px, -30px) scale(0); }
+}
+
+/* Loading Content Overlay */
+.loading-content-overlay {
+  position: absolute;
+  bottom: 5%;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  width: 90%;
+  padding: 1.5rem 2rem;
+  background: var(--glass-bg-dark);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  animation: overlay-fade-in 1s ease-out forwards;
+}
+
+@keyframes overlay-fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.loading-subtitle {
+  color: var(--color-accent);
+  font-family: var(--font-headings);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .scene-title { font-size: 1.8rem; top: 15%; }
+  .school-container { bottom: 40%; transform: scale(0.8); }
+  .school-van { bottom: 40%; }
+  .road { bottom: 40%; }
+  .children-group { bottom: 40%; }
+}
+
+/* Progress Indicator styling */
+.progress-bar-container {
+  width: 100%;
+  height: 4px;
+  background: var(--color-border);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 0.75rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-light));
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+  transition: width 0.1s linear;
+}
+
+.progress-percentage {
+  color: var(--color-text-muted);
+  font-family: var(--font-headings);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+

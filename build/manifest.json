@@ -1,0 +1,9 @@
+{
+  "short_name": "Delhi World School",
+  "name": "Delhi World School and College",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0A192F",
+  "background_color": "#ffffff"
+}

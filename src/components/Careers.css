@@ -1,0 +1,458 @@
+.careers-page {
+  background-color: var(--color-bg-light);
+  padding-top: 90px;
+}
+
+.careers-hero {
+  position: relative;
+  height: 400px;
+  background-color: var(--color-primary-dark);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.careers-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--careers-hero-overlay);
+  z-index: 2;
+}
+
+.careers-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=1200');
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+.careers-hero-container {
+  position: relative;
+  z-index: 3;
+  text-align: left;
+}
+
+.careers-hero-content {
+  max-width: 800px;
+}
+
+.careers-title {
+  font-size: 3.25rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.careers-subtitle {
+  font-size: 1.15rem;
+  color: var(--color-text-dark);
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.gold-tag {
+  color: var(--color-accent) !important;
+  border-color: rgba(212, 175, 55, 0.3) !important;
+  background: rgba(212, 175, 55, 0.1) !important;
+}
+
+/* Culture Benefits Section */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.benefit-card {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.benefit-icon-box {
+  width: 50px;
+  height: 50px;
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--color-accent-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.benefit-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.benefit-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--color-primary);
+}
+
+.benefit-card p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* Vacancy Postings */
+.vacancies-section {
+  background-color: var(--color-bg-alt);
+}
+
+.vacancies-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.job-card {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.job-header {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.job-type-badge {
+  display: inline-block;
+  background: rgba(212, 175, 55, 0.15);
+  color: var(--color-accent-light);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.job-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.job-dept {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.job-desc {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  border-top: 1px solid var(--color-border);
+  padding-top: 1.5rem;
+  gap: 1rem;
+}
+
+.job-details-meta {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.meta-item svg {
+  color: var(--color-accent-dark);
+}
+
+.btn-apply {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.85rem;
+}
+
+/* Recruitment Application Form */
+.application-section {
+  background-color: var(--color-bg-light);
+}
+
+.application-container {
+  padding: 5rem 4rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.form-header h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.form-header p {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.recruitment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.span-2 {
+  grid-column: span 2;
+}
+
+/* File Upload Field Styles */
+.upload-container {
+  border: 2px dashed var(--color-border);
+  padding: 2.5rem 1.5rem;
+  border-radius: var(--radius-sm);
+  text-align: center;
+  cursor: pointer;
+  background: var(--color-bg-alt);
+  transition: var(--transition-normal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+}
+
+.upload-container:hover {
+  border-color: var(--color-accent);
+  background: rgba(212, 175, 55, 0.03);
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-muted);
+}
+
+.upload-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--color-accent-dark);
+}
+
+.upload-placeholder span {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.upload-progress-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.upload-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spinner 1s infinite linear;
+}
+
+.upload-complete-box {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+  text-align: left;
+}
+
+.uploaded-file-icon {
+  width: 36px;
+  height: 36px;
+  color: var(--color-accent-dark);
+  flex-shrink: 0;
+}
+
+.uploaded-file-details {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.file-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-size {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.file-checked-icon {
+  color: #10B981; /* Green */
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* Form Errors */
+.error-border {
+  border-color: #EF4444 !important;
+}
+
+.error-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #EF4444;
+  font-size: 0.8rem;
+  margin-top: 0.35rem;
+  font-weight: 600;
+}
+
+.btn-submit {
+  padding: 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  width: 100%;
+}
+
+.btn-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spinner 1s infinite linear;
+  margin-right: 0.5rem;
+}
+
+/* Success Message Overlay */
+.success-wrapper {
+  text-align: center;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.success-icon-box {
+  width: 100px;
+  height: 100px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #10B981;
+}
+
+.success-wrapper h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.success-wrapper p {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.btn-reset {
+  margin-top: 1.5rem;
+}
+
+/* Media Queries */
+@media (max-width: 992px) {
+  .careers-title {
+    font-size: 2.5rem;
+  }
+  .vacancies-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .application-container {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .span-2 {
+    grid-column: span 1;
+  }
+  .job-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .btn-apply {
+    width: 100%;
+  }
+}

@@ -1,0 +1,141 @@
+/* StartLearningButton.css */
+
+.fab-container {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.fab-tooltip {
+  background: rgba(10, 25, 47, 0.85);
+  color: var(--color-text-light);
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-family: var(--font-headings);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  pointer-events: none;
+  border: 1px solid rgba(212, 175, 55, 0.3); /* Gold accent */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
+}
+
+.fab-tooltip.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fab-button {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(16, 42, 76, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 0 20px rgba(212, 175, 55, 0.1);
+  overflow: hidden;
+}
+
+/* Gradient border using pseudo-element */
+.fab-button::before {
+  content: '';
+  position: absolute;
+  top: -2px; left: -2px; right: -2px; bottom: -2px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.6) 0%, rgba(212,175,55,0.6) 100%);
+  z-index: -1;
+  border-radius: 50%;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.fab-button:hover {
+  transform: scale(1.1) translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(212, 175, 55, 0.4);
+}
+
+.fab-star-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.3;
+  transition: all 0.4s ease;
+  z-index: 1;
+}
+
+.star-bg-icon {
+  width: 140%;
+  height: 140%;
+  color: var(--color-accent);
+  animation: slow-spin 10s linear infinite;
+}
+
+.fab-button:hover .fab-star-glow {
+  opacity: 0.8;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.fab-icon-wrapper {
+  position: relative;
+  z-index: 2;
+  color: var(--color-text-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.fab-button:hover .fab-icon-wrapper {
+  color: var(--color-accent);
+}
+
+.premium-glow {
+  animation: subtle-pulse 3s infinite alternate;
+}
+
+@keyframes slow-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes subtle-pulse {
+  0% { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 0 20px rgba(212, 175, 55, 0.1); }
+  100% { box-shadow: 0 10px 40px rgba(212, 175, 55, 0.3), inset 0 0 30px rgba(212, 175, 55, 0.2); }
+}
+
+@media (max-width: 768px) {
+  .fab-container {
+    bottom: 25px;
+    right: 25px;
+  }
+  .fab-button {
+    width: 70px;
+    height: 70px;
+  }
+  .fab-tooltip {
+    display: none;
+  }
+}
