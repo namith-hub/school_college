@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/school_college/static/css/main.b6a4cf24.css",
+    "main.js": "/school_college/static/js/main.daa197e3.js",
+    "index.html": "/school_college/index.html",
+    "main.b6a4cf24.css.map": "/school_college/static/css/main.b6a4cf24.css.map",
+    "main.daa197e3.js.map": "/school_college/static/js/main.daa197e3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6a4cf24.css",
+    "static/js/main.daa197e3.js"
+  ]
+}
